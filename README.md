@@ -110,11 +110,6 @@ board so a single frame shows every visual element.
 
 ## Graphics notes
 
-The art is drawn with rectangles rather than loaded as bitmaps, which keeps the
-binary at 22 KB and the edges crisp. Earlier photo-based bitmaps are kept in
-`art/` for reference; they are not compiled in. `art/startscherm.jpg` is the
-original title screen this layout follows.
-
 Palette indices were measured from the hardware rather than assumed: custom
 colours set with `COLOUR l,r,g,b` are snapped by the VDP to the nearest hardware
 colour, so the game uses the mode 8 palette entries directly.
