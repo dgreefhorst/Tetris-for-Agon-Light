@@ -3,32 +3,6 @@
 A Tetris in C built with the **AgonDev** toolchain (LLVM + GNU as, eZ80 ADL).
 Graphics through the VDP in double-buffered mode 136 (320x240, 64 colours).
 
-## Build
-
-```sh
-export PATH=~/agondev/bin:$PATH
-make
-```
-
-Output: `bin/tetris.bin`.
-
-On the Agon:
-
-```
-*cd /bin
-*load tetris.bin
-*run
-```
-
-Or straight from a MOS 3.0 prompt: `*RunBin /bin/tetris.bin`.
-
-The Fab Agon Emulator can run the same binary:
-
-```sh
-cp bin/tetris.bin <emulator>/sdcard/bin/
-# with <emulator>/sdcard/autoexec.txt containing: RunBin /bin/tetris.bin
-```
-
 ## Controls
 
 | Key | Action |
